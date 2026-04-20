@@ -87,9 +87,27 @@ skills/
 
 ---
 
+### 4. Obsidian Theme Designer
+
+| 项目 | 详情 |
+|------|------|
+| **名称** | obsidian-theme-designer |
+| **作者** | XiangyuSu611 |
+| **地址** | [github.com/XiangyuSu611/obsidian-theme-designer](https://github.com/XiangyuSu611/obsidian-theme-designer) |
+| **功能** | 通过可视化偏好驱动的工作流为 Obsidian 设计自定义主题 |
+
+**主要特性：**
+- ✅ 浏览器内预览：风格、配色、字体的实时样张
+- ✅ 中英文双语支持（偏好问答 + 文档）
+- ✅ 根据用户交互迭代收集风格方向 → 配色方案 → 字体选择
+- ✅ 生成即插即用的 CSS 片段，拖入 `.obsidian/snippets/` 即可
+- ✅ Windows 自动下载并安装 Google Fonts
+
+---
+
 ## 🔌 Obsidian 插件集成 | Plugin Integrations
 
-### 4. Claudian
+### 5. Claudian
 
 | 项目 | 详情 |
 |------|------|
@@ -108,7 +126,7 @@ skills/
 
 ---
 
-### 5. Agent Client
+### 6. Agent Client
 
 | 项目 | 详情 |
 |------|------|
@@ -125,7 +143,7 @@ skills/
 
 ---
 
-### 6. CAO (Claude AI for Obsidian)
+### 7. CAO (Claude AI for Obsidian)
 
 | 项目 | 详情 |
 |------|------|
@@ -142,7 +160,7 @@ skills/
 
 ---
 
-### 7. obsidian-claude-code
+### 8. obsidian-claude-code
 
 | 项目 | 详情 |
 |------|------|
@@ -160,7 +178,7 @@ skills/
 
 ## 🔗 MCP 集成 | MCP Integrations
 
-### 8. Claudesidian MCP
+### 9. Claudesidian MCP
 
 | 项目 | 详情 |
 |------|------|
